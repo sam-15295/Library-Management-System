@@ -1,0 +1,8 @@
+# Ignore compiled object files
+*.o
+
+# Ignore the executable
+library_mgmt
+
+# Ignore VS Code settings
+.vscode/
